@@ -1,6 +1,10 @@
 # Spectre: CINEC WarriorBots 2023
 
+**Winner, CINEC WarriorBots 2023**
+
 Firmware for an autonomous maze-solving robot built for The WarriorBots, the CINEC Robotics Challenge 2023, Senior Category (12-20 years). The robot explores an unknown maze, remembers its walls, then takes the shortest route it has found.
+
+<img src="docs/robot.jpg" alt="The robot with the winner's trophy beside the competition maze" width="480">
 
 ## How it works
 
